@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "migrate-list-items-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/migrateListItems/MigrateListItemsWebPart.js",
+          "manifest": "./src/webparts/migrateListItems/MigrateListItemsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MigrateListItemsWebPartStrings": "lib/webparts/migrateListItems/loc/{locale}.js"
+  }
+}

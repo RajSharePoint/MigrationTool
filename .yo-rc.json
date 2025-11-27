@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.13.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "list-migration-tool",
+    "libraryId": "54c55731-3646-4902-8c82-c2b12a44b351",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "list-migration-tool",
+    "solutionShortDescription": "list-migration-tool description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

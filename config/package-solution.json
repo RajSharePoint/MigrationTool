@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "list-migration-tool-client-side-solution",
+    "id": "54c55731-3646-4902-8c82-c2b12a44b351",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "list-migration-tool description"
+      },
+      "longDescription": {
+        "default": "list-migration-tool description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "list-migration-tool Feature",
+        "description": "The feature that activates elements of the list-migration-tool solution.",
+        "id": "6799d368-7429-4071-b3e6-de64ba6dbeff",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/list-migration-tool.sppkg"
+  }
+}
