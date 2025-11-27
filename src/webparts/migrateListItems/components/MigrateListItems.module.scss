@@ -1,17 +1,26 @@
 @import '~@fluentui/react/dist/sass/References.scss';
 
 .migrateListItems {
-  overflow: hidden;
-  padding: 1em;
+  overflow: auto;
+  padding: 2rem;
   color: "[theme:bodyText, default: #323130]";
   color: var(--bodyText);
+  
   &.teams {
     font-family: $ms-font-family-fallbacks;
   }
 }
 
+.panel {
+  margin-bottom: 2rem;
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
 .welcome {
   text-align: center;
+  margin-bottom: 2rem;
 }
 
 .welcomeImage {
@@ -23,12 +32,12 @@
   a {
     text-decoration: none;
     color: "[theme:link, default:#03787c]";
-    color: var(--link); // note: CSS Custom Properties support is limited to modern browsers only
+    color: var(--link);
 
     &:hover {
       text-decoration: underline;
       color: "[theme:linkHovered, default: #014446]";
-      color: var(--linkHovered); // note: CSS Custom Properties support is limited to modern browsers only
+      color: var(--linkHovered);
     }
   }
 }
