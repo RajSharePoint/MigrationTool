@@ -1,0 +1,75 @@
+GitHub Copilot: Help me build a full single-page SPFx React (functional components) webpart solution for migrating SharePoint Online list items between two site collections within the same tenant.
+
+## High-Level Requirements
+- This is an SPFx webpart created using Yeoman (latest generator). Build inside the existing structure.
+- Build a **single page application UI** using **ReactJS functional components + Fluent UI v9**.
+- User has full control permissions on both source and destination sites.
+
+## Core Features
+
+### 1. Source Selection Panel
+- Input textbox for **Source Site Collection URL**.
+- Dropdown (or combobox) to select **any list** from the source site.
+- Auto-load list names after entering the site URL.
+- Provide filters:
+  - Created Date (>=)
+  - Modified Date (>=)
+  - Item ID (>=)
+- After selecting filters, show:
+  - **"Eligible Item Count"** based on CAML query or REST query.
+
+### 2. Destination Selection Panel
+- Input textbox for **Destination Site Collection URL**.
+- Dropdown to select the **destination list** (must be the same type/structure as source).
+- Validate that the list exists.
+
+### 3. Migration Execution Panel
+- Button: **Start Migration**
+- For each item in the eligible set:
+  - Read item from source list
+  - Create item in destination list
+- Show a **progress bar + numeric progress indicator (e.g., 45/120 migrated)**.
+- If an error occurs during migration:
+  - Show the error message
+  - Prompt the user: **Continue / Stop Migration**
+- Maintain a simple log array:
+  - Item ID
+  - Status (Success / Error)
+  - Error message (if any)
+- At the end, show a downloadable JSON log file.
+
+### 4. Fluent UI v9 + Modern UX
+- Use Fluent UI v9 components:
+  - TextField
+  - Dropdown / Combobox
+  - Button
+  - ProgressBar
+  - Card / Flex layouts
+  - Theme-compliant styling
+- The UI should look clean, modern, Microsoft-aligned.
+- Use React hooks (useState, useEffect) properly.
+
+### 5. Technical Requirements
+- Use **PnP JS v4** or **SPHttpClient** for SharePoint data operations.
+- Modularize code into components:
+  - SourceSelector.tsx
+  - DestinationSelector.tsx
+  - MigrationRunner.tsx
+  - LogViewer.tsx (optional)
+- Implement helper services:
+  - SharePointListService.ts (get lists, get items, migrate items)
+  - CamlBuilder.ts (optional for filters)
+- Include proper error handling and loading states.
+- Follow TypeScript best practices.
+
+### 6. Output Expected from Copilot
+Generate:
+- Component skeletons
+- Fluent UI-based layout
+- Business logic structure
+- Sample code for list read/write
+- Progress handling logic
+- Logging mechanism
+
+##
+Please begin by generating the overall component layout, folder structure, and initial React code using Fluent UI v9 styling. Then proceed to implement API calls and migration logic.
